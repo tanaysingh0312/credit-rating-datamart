@@ -9,7 +9,7 @@ It ingests multi-vendor rating feeds (**Moody's**, **S&P**, **Fitch**), preserve
 ## Architecture & Project Structure
 
 ```text
-credit-rating-app/
+credit-rating-datamart/
 ├── .github/workflows/ci.yml   # GitHub Actions CI (ruff, pytest, eslint, vite build)
 ├── backend/
 │   ├── app/
