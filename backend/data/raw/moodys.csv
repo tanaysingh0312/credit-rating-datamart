@@ -1,0 +1,21 @@
+SecurityId,VendorCode,RatingType,ExchangeCode,RatingDate,RatingCode
+JPN302YY,Moody's,Long Term,BSE,2024-03-17,B2
+US847X29,Moody's,Long Term,DAX,2024-02-01,Baa2
+UKS623JA,Moody's,Long Term,NSE,2024-04-22,A2
+AM93THG,Moody's,Long Term,BSE,2024-05-30,A3
+AUS551BB,Moody's,Long Term,LSE,2024-07-04,Ba1
+BRA221CC,Moody's,Long Term,NSE,2024-08-02,Aaa
+UKS623JA,Moody's,Long Term,NSE,2024-02-18,Baa2
+IND442PL,Moody's,Long Term,DAX,2024-02-14,Aaa
+AM93THG,Moody's,Long Term,DAX,2024-09-17,B2
+AM93THG,Moody's,Long Term,LSE,2024-02-20,B1
+CAN889AA,Moody's,Long Term,BSE,2024-04-21,B1
+UKS623JA,Moody's,Long Term,NSE,2024-09-04,A3
+DEU901XX,Moody's,Long Term,NSE,2024-08-17,Aa1
+IND442PL,Moody's,Long Term,DAX,2024-04-22,Ba1
+AUS551BB,Moody's,Long Term,DAX,2024-10-26,Ba1
+FRA115ZZ,Moody's,Long Term,DAX,2024-05-11,Ba1
+CAN889AA,Moody's,Long Term,NYSE,2024-10-06,Ba2
+AM93THG,Moody's,Long Term,NSE,2024-03-22,A2
+BRA221CC,Moody's,Long Term,NSE,2024-05-04,A1
+AM93THG,Moody's,Long Term,NSE,2024-11-01,Aaa
